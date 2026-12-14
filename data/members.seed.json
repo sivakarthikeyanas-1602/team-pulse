@@ -1,0 +1,16 @@
+[
+  { "id": "aditi-rao", "name": "Aditi Rao", "role": "Product Designer", "team": "Design", "status": "available", "note": "", "minutesAgo": 12 },
+  { "id": "kabir-malhotra", "name": "Kabir Malhotra", "role": "UX Researcher", "team": "Design", "status": "busy", "note": "User interviews until 3 pm", "minutesAgo": 47 },
+  { "id": "sneha-kulkarni", "name": "Sneha Kulkarni", "role": "Frontend Developer", "team": "Engineering", "status": "available", "note": "", "minutesAgo": 5 },
+  { "id": "vikram-desai", "name": "Vikram Desai", "role": "Backend Developer", "team": "Engineering", "status": "busy", "note": "Fixing the payments bug", "minutesAgo": 23 },
+  { "id": "farah-khan", "name": "Farah Khan", "role": "QA Engineer", "team": "Engineering", "status": "away", "note": "Back at 2:30 pm", "minutesAgo": 64 },
+  { "id": "rohan-iyer", "name": "Rohan Iyer", "role": "DevOps Engineer", "team": "Engineering", "status": "available", "note": "On call this week", "minutesAgo": 120 },
+  { "id": "meenakshi-pillai", "name": "Meenakshi Pillai", "role": "Engineering Manager", "team": "Engineering", "status": "busy", "note": "One-to-ones all afternoon", "minutesAgo": 35 },
+  { "id": "arjun-bhatt", "name": "Arjun Bhatt", "role": "Support Lead", "team": "Support", "status": "available", "note": "", "minutesAgo": 8 },
+  { "id": "divya-menon", "name": "Divya Menon", "role": "Support Specialist", "team": "Support", "status": "away", "note": "Lunch break", "minutesAgo": 18 },
+  { "id": "harpreet-gill", "name": "Harpreet Gill", "role": "Support Specialist", "team": "Support", "status": "available", "note": "Taking chats", "minutesAgo": 3 },
+  { "id": "nikhil-joshi", "name": "Nikhil Joshi", "role": "Content Writer", "team": "Marketing", "status": "busy", "note": "Writing the launch post", "minutesAgo": 52 },
+  { "id": "tanvi-shah", "name": "Tanvi Shah", "role": "Marketing Manager", "team": "Marketing", "status": "available", "note": "", "minutesAgo": 15 },
+  { "id": "imran-qureshi", "name": "Imran Qureshi", "role": "Data Analyst", "team": "Marketing", "status": "away", "note": "Doctor's appointment, back tomorrow", "minutesAgo": 190 },
+  { "id": "lakshmi-narayan", "name": "Lakshmi Narayan", "role": "Social Media Executive", "team": "Marketing", "status": "available", "note": "", "minutesAgo": 30 }
+]
