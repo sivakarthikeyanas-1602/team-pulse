@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Pulse: who is available right now</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div>
+        <h1>Team Pulse</h1>
+        <p class="muted">Who is available right now. Changes show on every open screen at once.</p>
+      </div>
+      <p class="live" id="live" data-state="off" role="status"><span class="live-dot" aria-hidden="true"></span><span id="live-text">Not live yet</span></p>
+    </header>
+
+    <section class="tiles" aria-label="Summary">
+      <div class="tile available"><span class="tile-label"><span class="dot" aria-hidden="true"></span>Available</span><strong id="count-available">-</strong></div>
+      <div class="tile busy"><span class="tile-label"><span class="dot" aria-hidden="true"></span>Busy</span><strong id="count-busy">-</strong></div>
+      <div class="tile away"><span class="tile-label"><span class="dot" aria-hidden="true"></span>Away</span><strong id="count-away">-</strong></div>
+    </section>
+
+    <section class="me" aria-labelledby="me-title">
+      <h2 id="me-title">Your status</h2>
+      <div class="me-row">
+        <label class="field">
+          <span>I am</span>
+          <select id="me"><option value="">Choose your name</option></select>
+        </label>
+        <div class="toggles" role="group" aria-label="Status">
+          <button type="button" class="toggle" data-status="available">Available</button>
+          <button type="button" class="toggle" data-status="busy">Busy</button>
+          <button type="button" class="toggle" data-status="away">Away</button>
+        </div>
+        <label class="field grow">
+          <span>Note <span class="counter" id="note-count">0 / 80</span></span>
+          <input type="text" id="note" maxlength="80" placeholder="For example: back at 3 pm" autocomplete="off">
+        </label>
+      </div>
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="team-title">
+      <div class="filters">
+        <h2 id="team-title">Team</h2>
+        <div class="chips" role="group" aria-label="Show">
+          <button type="button" class="chip" data-show="all" aria-pressed="true">Everyone</button>
+          <button type="button" class="chip" data-show="available" aria-pressed="false">Available</button>
+          <button type="button" class="chip" data-show="busy" aria-pressed="false">Busy</button>
+          <button type="button" class="chip" data-show="away" aria-pressed="false">Away</button>
+        </div>
+        <label class="field inline">
+          <span class="visually-hidden">Team</span>
+          <select id="team"><option value="all">All teams</option></select>
+        </label>
+      </div>
+      <ul class="grid" id="grid"></ul>
+      <p class="empty" id="empty" hidden>Nobody matches these filters.</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
