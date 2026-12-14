@@ -1,0 +1,128 @@
+[
+  {
+    "id": "aditi-rao",
+    "name": "Aditi Rao",
+    "role": "Product Designer",
+    "team": "Design",
+    "status": "available",
+    "note": "",
+    "updatedAt": "2026-12-14T13:18:24.130Z"
+  },
+  {
+    "id": "kabir-malhotra",
+    "name": "Kabir Malhotra",
+    "role": "UX Researcher",
+    "team": "Design",
+    "status": "busy",
+    "note": "User interviews until 3 pm",
+    "updatedAt": "2026-12-14T12:22:03.193Z"
+  },
+  {
+    "id": "sneha-kulkarni",
+    "name": "Sneha Kulkarni",
+    "role": "Frontend Developer",
+    "team": "Engineering",
+    "status": "available",
+    "note": "",
+    "updatedAt": "2026-12-14T13:04:03.193Z"
+  },
+  {
+    "id": "vikram-desai",
+    "name": "Vikram Desai",
+    "role": "Backend Developer",
+    "team": "Engineering",
+    "status": "busy",
+    "note": "Fixing the payments bug",
+    "updatedAt": "2026-12-14T12:46:03.193Z"
+  },
+  {
+    "id": "farah-khan",
+    "name": "Farah Khan",
+    "role": "QA Engineer",
+    "team": "Engineering",
+    "status": "away",
+    "note": "Back at 2:30 pm",
+    "updatedAt": "2026-12-14T12:05:03.193Z"
+  },
+  {
+    "id": "rohan-iyer",
+    "name": "Rohan Iyer",
+    "role": "DevOps Engineer",
+    "team": "Engineering",
+    "status": "available",
+    "note": "On call this week",
+    "updatedAt": "2026-12-14T11:09:03.193Z"
+  },
+  {
+    "id": "meenakshi-pillai",
+    "name": "Meenakshi Pillai",
+    "role": "Engineering Manager",
+    "team": "Engineering",
+    "status": "available",
+    "note": "One-to-ones all afternoon",
+    "updatedAt": "2026-12-14T13:17:43.444Z"
+  },
+  {
+    "id": "arjun-bhatt",
+    "name": "Arjun Bhatt",
+    "role": "Support Lead",
+    "team": "Support",
+    "status": "available",
+    "note": "",
+    "updatedAt": "2026-12-14T13:17:27.841Z"
+  },
+  {
+    "id": "divya-menon",
+    "name": "Divya Menon",
+    "role": "Support Specialist",
+    "team": "Support",
+    "status": "away",
+    "note": "Lunch break",
+    "updatedAt": "2026-12-14T12:51:03.193Z"
+  },
+  {
+    "id": "harpreet-gill",
+    "name": "Harpreet Gill",
+    "role": "Support Specialist",
+    "team": "Support",
+    "status": "available",
+    "note": "Taking chats",
+    "updatedAt": "2026-12-14T13:06:03.193Z"
+  },
+  {
+    "id": "nikhil-joshi",
+    "name": "Nikhil Joshi",
+    "role": "Content Writer",
+    "team": "Marketing",
+    "status": "busy",
+    "note": "Writing the launch post",
+    "updatedAt": "2026-12-14T12:17:03.193Z"
+  },
+  {
+    "id": "tanvi-shah",
+    "name": "Tanvi Shah",
+    "role": "Marketing Manager",
+    "team": "Marketing",
+    "status": "available",
+    "note": "",
+    "updatedAt": "2026-12-14T12:54:03.193Z"
+  },
+  {
+    "id": "imran-qureshi",
+    "name": "Imran Qureshi",
+    "role": "Data Analyst",
+    "team": "Marketing",
+    "status": "away",
+    "note": "Doctor's appointment, back tomorrow",
+    "updatedAt": "2026-12-14T09:59:03.193Z"
+  },
+  {
+    "id": "lakshmi-narayan",
+    "name": "Lakshmi Narayan",
+    "role": "Social Media Executive",
+    "team": "Marketing",
+    "status": "available",
+    "note": "",
+    "updatedAt": "2026-12-14T12:39:03.193Z"
+  }
+]
