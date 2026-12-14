@@ -1,0 +1,45 @@
+# Sample requests for the Team Pulse API.
+# In VS Code, install the "REST Client" extension and click "Send Request" above a request.
+
+@base = http://localhost:3000
+
+### Everyone, A to Z
+GET {{base}}/api/members
+
+### Only the people who are busy
+GET {{base}}/api/members?status=busy
+
+### Only one team
+GET {{base}}/api/members?team=Engineering
+
+### Both filters together
+GET {{base}}/api/members?status=available&team=Support
+
+### A status that does not exist: expect 400
+GET {{base}}/api/members?status=sleeping
+
+### Set a status and a note
+PATCH {{base}}/api/members/sneha-kulkarni/status
+Content-Type: application/json
+
+{ "status": "busy", "note": "Reviewing pull requests until 4 pm" }
+
+### A wrong status: expect 400
+PATCH {{base}}/api/members/sneha-kulkarni/status
+Content-Type: application/json
+
+{ "status": "sleeping" }
+
+### Someone who does not exist: expect 404
+PATCH {{base}}/api/members/nobody-here/status
+Content-Type: application/json
+
+{ "status": "away" }
+
+### The counts
+GET {{base}}/api/summary
+
+# The live stream (GET /api/events) never ends, so REST Client cannot show it. Watch it in a terminal
+# instead (curl.exe in PowerShell, curl elsewhere), then send the PATCH above: the change appears at once.
+#   curl.exe -N http://localhost:3000/api/events
+# Or open the app, press F12, choose Network, click the "events" request and open its EventStream tab.
